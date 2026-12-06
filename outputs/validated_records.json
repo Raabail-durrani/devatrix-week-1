@@ -1,0 +1,392 @@
+{
+  "records": [
+    {
+      "id": 1,
+      "split": "dev",
+      "message": "Hello, I need a website for my bakery where customers can see the menu and place orders online. My budget is 80000 PKR and I need it within one month.",
+      "service": "website development",
+      "project_type": "bakery website with menu and online ordering",
+      "budget": 80000.0,
+      "currency": "PKR",
+      "deadline": "one month",
+      "summary": "The client needs a bakery website featuring a menu and online ordering capabilities, with a budget of 80000 PKR and a one-month deadline.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 2,
+      "split": "dev",
+      "message": "I want a mobile app for my salon so clients can book appointments easily. I need it ready in 2 months, but I have not fixed a budget yet.",
+      "service": "mobile app development",
+      "project_type": "salon booking app",
+      "budget": null,
+      "currency": null,
+      "deadline": "2 months",
+      "summary": "The client wants a mobile app developed for their salon to facilitate easy client appointment booking. The project has a 2-month deadline, but the budget has not been determined yet.",
+      "missing_fields": [
+        "budget",
+        "currency"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 3,
+      "split": "dev",
+      "message": "We need an e-commerce website for our electronics store with online payment. Our budget is 2500 USD and the deadline is 45 days.",
+      "service": "e-commerce website",
+      "project_type": "electronics store with online payment",
+      "budget": 2500.0,
+      "currency": "USD",
+      "deadline": "45 days",
+      "summary": "The client requires an e-commerce website with online payment capabilities for an electronics store, with a budget of 2500 USD and a 45-day deadline.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 4,
+      "split": "dev",
+      "message": "I need some software for my office but I am not sure what exactly. Can someone please call me to discuss?",
+      "service": null,
+      "project_type": "software",
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "The client needs software for their office, is unsure of the exact requirements, and has requested a phone call to discuss further.",
+      "missing_fields": [
+        "service",
+        "budget",
+        "currency",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 5,
+      "split": "dev",
+      "message": "Our app looks old. We need a complete UI UX redesign of our mobile app. We can spend 120000 PKR on this.",
+      "service": "UI UX redesign",
+      "project_type": "mobile app",
+      "budget": 120000.0,
+      "currency": "PKR",
+      "deadline": null,
+      "summary": "The client wants a complete UI and UX redesign for their outdated mobile app and has a budget of 120000 PKR.",
+      "missing_fields": [
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 6,
+      "split": "dev",
+      "message": "We are a school and we need a management software to handle students, fees and attendance. Budget is 500000 PKR and we need it in 3 months.",
+      "service": "management software",
+      "project_type": null,
+      "budget": 500000.0,
+      "currency": "PKR",
+      "deadline": "3 months",
+      "summary": "A school requires a management software to handle students, fees, and attendance with a budget of 500000 PKR and a deadline of 3 months.",
+      "missing_fields": [
+        "project_type"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 7,
+      "split": "dev",
+      "message": "Can you add a chatbot to our real estate website that answers visitor questions? We have 900 USD for this work.",
+      "service": "chatbot development",
+      "project_type": "real estate website chatbot",
+      "budget": 900.0,
+      "currency": "USD",
+      "deadline": null,
+      "summary": "The client wants to add a chatbot to their real estate website to answer visitor questions, with a budget of 900 USD.",
+      "missing_fields": [
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 8,
+      "split": "dev",
+      "message": "I am a photographer and I need a simple portfolio website to show my work. Please tell me your charges and how long it will take.",
+      "service": "portfolio website",
+      "project_type": "website",
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "A photographer needs a simple portfolio website to showcase their work and is asking for pricing and timeline estimates.",
+      "missing_fields": [
+        "budget",
+        "currency",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 9,
+      "split": "dev",
+      "message": "We need a POS system for our restaurant with billing and kitchen orders. Budget is 300000 PKR, required in 6 weeks.",
+      "service": "POS system",
+      "project_type": "restaurant POS system with billing and kitchen orders",
+      "budget": 300000.0,
+      "currency": "PKR",
+      "deadline": "6 weeks",
+      "summary": "The client requires a restaurant POS system that includes billing and kitchen order functionalities, with a budget of 300000 PKR and a completion deadline of 6 weeks.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 10,
+      "split": "dev",
+      "message": "I want to launch an online course platform where students can watch recorded lectures. My budget is 4000 EUR and I want it ready in 2 months.",
+      "service": "online course platform development",
+      "project_type": "web development",
+      "budget": 4000.0,
+      "currency": "EUR",
+      "deadline": "2 months",
+      "summary": "The client wants to launch an online course platform for streaming recorded lectures with a budget of 4000 EUR and a 2-month deadline.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 11,
+      "split": "dev",
+      "message": "We need inventory software for our small warehouse to track stock in and out. Our budget is around 200000 PKR.",
+      "service": "inventory software",
+      "project_type": null,
+      "budget": 200000.0,
+      "currency": "PKR",
+      "deadline": null,
+      "summary": "The client requires inventory software for a small warehouse to track stock in and out, with a budget of 200000 PKR.",
+      "missing_fields": [
+        "project_type",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 12,
+      "split": "dev",
+      "message": "Our company website is already built. We only need monthly maintenance and small updates. We can pay 15000 PKR per month.",
+      "service": "monthly maintenance and small updates",
+      "project_type": "website maintenance",
+      "budget": 15000.0,
+      "currency": "PKR",
+      "deadline": null,
+      "summary": "The client requires monthly maintenance and small updates for their existing company website with a budget of 15000 PKR per month.",
+      "missing_fields": [
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 13,
+      "split": "eval",
+      "message": "Assalam o Alaikum, I need an e-commerce website for my clothing shop. My budget is 150000 PKR and I need it ready in 6 weeks.",
+      "service": "e-commerce website",
+      "project_type": "clothing shop",
+      "budget": 150000.0,
+      "currency": "PKR",
+      "deadline": "6 weeks",
+      "summary": "The client requires an e-commerce website for a clothing shop with a budget of 150000 PKR and a deadline of 6 weeks.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 14,
+      "split": "eval",
+      "message": "Hi, can you make a mobile app for food delivery? We have not decided the budget yet, please guide us about the cost.",
+      "service": "mobile app for food delivery",
+      "project_type": "mobile app",
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "The client is inquiring about the development of a food delivery mobile app and is asking for cost guidance as they have not yet determined a budget.",
+      "missing_fields": [
+        "budget",
+        "currency",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 15,
+      "split": "eval",
+      "message": "We run a small hospital and need a website where patients can book doctor appointments online. Our budget is 350000 PKR and we need it in 2 months.",
+      "service": "website development",
+      "project_type": "hospital appointment booking website",
+      "budget": 350000.0,
+      "currency": "PKR",
+      "deadline": "2 months",
+      "summary": "A small hospital requires a website for patients to book doctor appointments online, with a budget of 350000 PKR and a deadline of 2 months.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 16,
+      "split": "eval",
+      "message": "I want to start a taxi booking service and need a mobile app like Uber for my city. Budget is 5000 USD, deadline is 90 days.",
+      "service": "mobile app",
+      "project_type": "taxi booking service",
+      "budget": 5000.0,
+      "currency": "USD",
+      "deadline": "90 days",
+      "summary": "The client wants to develop a mobile app for a taxi booking service similar to Uber with a budget of 5000 USD and a deadline of 90 days.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 17,
+      "split": "eval",
+      "message": "My business is growing and I think I need to go digital, but I do not know where to start. Please advise me.",
+      "service": null,
+      "project_type": null,
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "The client is seeking advice on how to transition their growing business into the digital space, as they currently do not know where to start.",
+      "missing_fields": [
+        "service",
+        "project_type",
+        "budget",
+        "currency",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 18,
+      "split": "eval",
+      "message": "We need a CRM software for our sales team to track leads and follow ups. It should be ready within 1 month.",
+      "service": "CRM software",
+      "project_type": null,
+      "budget": null,
+      "currency": null,
+      "deadline": "1 month",
+      "summary": "The client needs CRM software for their sales team to track leads and follow-ups, to be completed within 1 month.",
+      "missing_fields": [
+        "project_type",
+        "budget",
+        "currency"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 19,
+      "split": "eval",
+      "message": "I need a property listing website where agents can post houses for sale and rent. My budget is 1800 EUR.",
+      "service": null,
+      "project_type": "property listing website",
+      "budget": 1800.0,
+      "currency": "EUR",
+      "deadline": null,
+      "summary": "The client is looking for a property listing website where agents can post houses for sale and rent with a budget of 1800 EUR.",
+      "missing_fields": [
+        "service",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 20,
+      "split": "eval",
+      "message": "Can you develop a small mobile game for kids with simple levels and cartoons? Our budget is 10000 USD and we need it in 6 months.",
+      "service": "development",
+      "project_type": "mobile game",
+      "budget": 10000.0,
+      "currency": "USD",
+      "deadline": "6 months",
+      "summary": "The client wants to develop a small mobile game for kids with simple levels and cartoons, within a budget of 10000 USD and a timeline of 6 months.",
+      "missing_fields": [],
+      "needs_review": false,
+      "status": "success"
+    },
+    {
+      "id": 21,
+      "split": "eval",
+      "message": "We need billing software for our pharmacy with medicine stock alerts. Budget is 120000 PKR, needed in 3 weeks.",
+      "service": "billing software",
+      "project_type": null,
+      "budget": 120000.0,
+      "currency": "PKR",
+      "deadline": "3 weeks",
+      "summary": "Client needs a billing software for their pharmacy with medicine stock alerts within 3 weeks for a budget of 120000 PKR.",
+      "missing_fields": [
+        "project_type"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 22,
+      "split": "eval",
+      "message": "I want a travel booking website where customers can book flights and hotels. Budget is 2500 GBP and I need it in 2 months.",
+      "service": null,
+      "project_type": "travel booking website",
+      "budget": 2500.0,
+      "currency": "GBP",
+      "deadline": "2 months",
+      "summary": "The client wants a travel booking website where customers can book flights and hotels with a budget of 2500 GBP and a delivery timeframe of 2 months.",
+      "missing_fields": [
+        "service"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 23,
+      "split": "eval",
+      "message": "We want an AI chatbot on our website to answer customer questions day and night. Please share your rates and timeline.",
+      "service": "AI chatbot",
+      "project_type": null,
+      "budget": null,
+      "currency": null,
+      "deadline": null,
+      "summary": "The client wants an AI chatbot on their website to answer customer inquiries 24/7 and is asking for rates and a project timeline.",
+      "missing_fields": [
+        "project_type",
+        "budget",
+        "currency",
+        "deadline"
+      ],
+      "needs_review": true,
+      "status": "success"
+    },
+    {
+      "id": 24,
+      "split": "eval",
+      "message": "Our academy needs a learning management system for online classes and quizzes. Budget is 600000 PKR, required in 4 months.",
+      "service": null,
+      "project_type": "learning management system",
+      "budget": 600000.0,
+      "currency": "PKR",
+      "deadline": "4 months",
+      "summary": "The client requires a learning management system for an academy to conduct online classes and quizzes within a 4-month deadline and a budget of 600000 PKR.",
+      "missing_fields": [
+        "service"
+      ],
+      "needs_review": true,
+      "status": "success"
+    }
+  ],
+  "failed": []
+}

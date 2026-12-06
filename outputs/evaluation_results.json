@@ -1,0 +1,378 @@
+{
+  "simple": {
+    "prompt_type": "simple",
+    "total": 12,
+    "valid_outputs": 0,
+    "valid_rate_percent": 0.0,
+    "field_correct": {
+      "service": 0,
+      "project_type": 0,
+      "budget": 0,
+      "currency": 0,
+      "deadline": 0
+    },
+    "total_fields_checked": 0,
+    "total_fields_correct": 0,
+    "field_accuracy_percent": 0,
+    "avg_latency_seconds": 0,
+    "failures": [
+      {
+        "id": 13,
+        "error": "gemini response is not valid JSON: Here are the details extracted from your client's message:\n\n*   **Project Type:** E-commerce Website\n*   **Industry/Niche:** Clothing Shop\n*   **Budget:** 150,000 PKR\n*   **Deadline/Timeline:** 6 weeks\n*   **Greeting/Tone:** Professional/Polite (Assalam o Alaikum)\n\n**Quick Recommendations for your response:**\n1.  **Acknowledge the Timeline:** 6 weeks is a comfortable timeframe for a standard e-commerce build, so confirm you can meet this.\n2.  **Scope Clarification:** Since it's a clothing store, you might want to clarify if they need specific features like product filters (size/color), inventory management, or integration with local payment gateways/courier services.\n3.  **Next Step:** Suggest a brief discovery call to discuss the design preferences and specific platform choice (e.g., WordPress/WooCommerce, Shopify, or custom development)."
+      },
+      {
+        "id": 14,
+        "error": "gemini response is not valid JSON: To provide a professional and helpful response, I have broken down the key details from your client’s message and suggested a way to handle the \"cost\" question, as it is a common point of ambiguity.\n\n### **Analysis of Client Message**\n*   **Project Goal:** Development of a mobile app for food delivery.\n*   **Budget Status:** Undecided/Open (The client is looking for consultation rather than having a fixed number).\n*   **Client Needs:** Guidance/Education on the cost of building such a platform.\n\n---\n\n### **How to respond to them**\nSince the cost of a food delivery app can range from $15,000 to over $150,000 depending on complexity, you should avoid giving a \"price tag\" immediately. Instead, **ask clarifying questions** to scope the project.\n\n**Suggested Reply:**\n\n> \"Hi [Client Name],\n>\n> Thanks for reaching out! I’d be happy to guide you through the process of building a food delivery app.\n>\n> Because food delivery platforms can range from simple local solutions to complex ecosystems (like DoorDash or UberEats), costs vary significantly based on the features you choose to include. To give you a realistic estimate, I’d love to learn a bit more about your vision:\n>\n> 1. **Target Audience:** Is this for a single restaurant/chain, or are you building a multi-vendor marketplace (connecting many restaurants to users)?\n> 2. **Platform:** Are you looking to launch on both iOS and Android?\n> 3. **Core Features:** Do you need features like real-time GPS tracking, secure payment gateways, driver dashboards, and push notifications?\n> 4. **Timeline:** Do you have a target launch date in mind?\n>\n> Once I have a better idea of these requirements, I can walk you through the development phases and provide a budget range that fits your specific needs. Are you available for a brief call this week to discuss?\"\n\n---\n\n### **Key points to keep in mind for your follow-up:**\nWhen you do talk to them, keep these three \"Cost Drivers\" in mind to explain the price to them:\n\n1.  **The \"Three App\" Rule:** Remind them that a food delivery platform usually requires **three** separate interfaces:\n    *   **Customer App:** For ordering and tracking.\n    *   **Restaurant/Merchant Portal:** For receiving and managing orders.\n    *   **Driver App:** For delivery navigation and earnings tracking.\n    *   *(Plus an Admin Panel for them to manage everything).*\n2.  **MVP vs. Full Build:** Suggest starting with an **MVP (Minimum Viable Product)**. This keeps initial costs lower by focusing only on the core functions (menu, cart, checkout) and adding advanced features (AI recommendations, loyalty programs, complex split payments) later.\n3.  **Tech Choice:** Explain the cost difference between **Cross-Platform** (e.g., Flutter/React Native—usually cheaper and faster) vs. **Native Development** (Swift/Kotlin—best performance but higher cost)."
+      },
+      {
+        "id": 15,
+        "error": "gemini response is not valid JSON: Here are the details extracted from the client’s request:\n\n### **Project Overview**\n*   **Client Profile:** Small Hospital\n*   **Project Goal:** Develop a website with an online doctor appointment booking system.\n\n### **Requirements & Constraints**\n*   **Core Functionality:** Integration of an online patient scheduling/booking system.\n*   **Budget:** 350,000 PKR.\n*   **Timeline:** 2 months.\n\n***\n\n### **Strategic Considerations for your Proposal:**\nTo ensure you deliver a professional solution within these constraints, you might want to consider the following when drafting your response:\n\n1.  **Technical Stack:** Since this is a hospital website, ensure you plan for **HIPAA/Data Privacy compliance** (or local health data regulations in Pakistan) to protect patient information.\n2.  **Features to Scope:**\n    *   **Patient side:** User registration, doctor profiles, calendar view, appointment confirmation, and SMS/Email notifications.\n    *   **Admin/Hospital side:** Dashboard to manage doctor schedules, view appointments, and patient records.\n3.  **Timeline Management:** 2 months is a healthy timeframe for a project of this budget, but you will need to prioritize a **\"Minimum Viable Product\" (MVP)** first (e.g., core booking functionality) before adding advanced features like payment gateways or electronic medical records (EMR).\n4.  **Budget Breakdown:** At 350k PKR, ensure you allocate costs for:\n    *   UI/UX Design.\n    *   Development (Frontend & Backend).\n    *   Hosting & Security (SSL certificates are non-negotiable for medical sites).\n    *   Training for hospital staff on how to use the admin dashboard.\n\n**Would you like me to draft a professional response/proposal email to this client?**"
+      },
+      {
+        "id": 16,
+        "error": "gemini response is not valid JSON: Here are the details extracted from your client's request, organized for your project planning:\n\n### **Project Overview: Taxi Booking Mobile App**\n\n*   **Service Objective:** Create a taxi booking platform (Uber-style) for a specific city.\n*   **Platform Requirements:** Mobile application (typically implies both Customer and Driver apps, plus an Admin dashboard).\n*   **Budget:** $5,000 USD.\n*   **Timeline:** 90 days (3 months).\n\n---\n\n### **Strategic Considerations (For your response)**\n\nGiven the parameters provided, here are a few things you should keep in mind before committing to this project:\n\n**1. Budget vs. Scope:**\n*   $5,000 is a very tight budget for a full-featured \"Uber-like\" app (which requires real-time GPS tracking, payment gateway integration, push notifications, and a backend server). \n*   **Recommendation:** To stay within budget, suggest a **MVP (Minimum Viable Product)** approach. Focus on the core user flow (booking, ride acceptance, and basic payment) rather than advanced features like ride scheduling, wallet systems, or multi-language support.\n\n**2. Development Strategy:**\n*   **Native vs. Cross-Platform:** To meet the 90-day deadline on this budget, you should strongly suggest using **Flutter** or **React Native**. This allows you to build for both iOS and Android simultaneously with a single codebase.\n*   **Pre-built Solutions:** Consider suggesting a \"white-label\" taxi script or a cloned template. Custom-coding an Uber-like app from scratch for $5k is extremely high-risk for a developer.\n\n**3. Potential Hidden Costs (Clarification needed):**\n*   **API Costs:** Google Maps API (used for routing and tracking) can get expensive quickly once the app scales.\n*   **Hosting:** Server infrastructure (AWS, Google Cloud, or DigitalOcean).\n*   **Apple/Google Store Fees:** The client needs to budget for Developer Account fees ($99/year for Apple, $25 one-time for Google).\n\n**4. Missing Information (Questions to ask the client):**\n*   \"Do you have a pre-existing fleet of drivers, or is this a pilot program?\"\n*   \"Do you require a specific payment gateway (Stripe, PayPal, local city options)?\"\n*   \"Do you need a web-based dispatch panel, or is an admin app sufficient?\"\n*   \"Is the $5,000 budget inclusive of all third-party service costs (maps, servers, etc.), or is that strictly for development?\"\n\n**Would you like me to draft a proposal or a response message for you to send to this client?**"
+      },
+      {
+        "id": 17,
+        "error": "gemini response is not valid JSON: To provide the best advice for your client, here is a breakdown of the key details extracted from their message and a suggested strategy for your response.\n\n### 1. Breakdown of Client Details\n*   **Current Status:** Business is in a growth phase (positive momentum).\n*   **The Problem:** The client lacks a digital presence and feels overwhelmed by where to begin.\n*   **The Intent:** Seeking professional guidance/consultancy on \"Digital Transformation.\"\n*   **The Tone:** Open-minded, slightly anxious about the complexity, and ready to take action.\n\n---\n\n### 2. Strategic Response Framework\nSince your client is at the very beginning of their digital journey, you should aim to be **structured, encouraging, and clear.** Avoid overwhelming them with technical jargon.\n\n**Structure your response using these four steps:**\n\n#### Step 1: Validate & Normalize\nAcknowledge their growth and reassure them that feeling \"lost\" is normal. \n*   *Example:* \"It’s a great sign that your business is growing! Many successful companies reach a point where digital tools become necessary to manage that momentum. You don’t need to do everything at once.\"\n\n#### Step 2: The \"Discovery\" Questions\nTo advise them properly, you need to know their goals. Ask these three questions:\n1.  **What is the primary business goal?** (e.g., Do you want to sell products online, generate more leads, or automate internal admin tasks?)\n2.  **Who is your target audience?** (Where do they spend their time online?)\n3.  **What is the biggest \"bottleneck\"?** (What task is currently taking up the most of your time?)\n\n#### Step 3: The Roadmap (The \"Where to Start\" approach)\nOffer a simplified path so they feel a sense of direction:\n*   **Phase 1: Foundation.** (Website/Landing page + Professional Email).\n*   **Phase 2: Visibility.** (Choosing the right social media platforms based on their audience).\n*   **Phase 3: Operations.** (Simple tools for invoicing, CRM, or scheduling).\n\n#### Step 4: The Call to Action (CTA)\nDon't send a long essay. Offer a low-barrier next step.\n*   *Example:* \"I’d love to help you map this out. Are you free for a 15-minute discovery call this Thursday or Friday to discuss your specific goals?\"\n\n---\n\n### 3. Quick Tips for the Follow-up\n*   **Speak their language:** Instead of saying \"digital transformation,\" use phrases like \"simplifying your workflow\" or \"connecting with more customers online.\"\n*   **Be the Expert:** Don't ask them what software they want; ask them what their *business problem* is, and then *prescribe* the software.\n*   **Provide a \"Quick Win\":** If you can identify one small thing they can change immediately, suggest it. It builds trust instantly.\n\n**Would you like me to draft a specific email template based on this framework for you to send to them?**"
+      },
+      {
+        "id": 18,
+        "error": "gemini response is not valid JSON: Based on the message provided, here are the details extracted for your project brief:\n\n*   **Product Needed:** CRM Software.\n*   **Target Users:** Sales team.\n*   **Primary Functionality:** \n    *   Lead tracking.\n    *   Follow-up management.\n*   **Timeline/Deadline:** Within 1 month.\n\n**Observations:**\n*   **Urgency:** The 1-month timeline is quite aggressive for a custom CRM build. You may need to clarify if they are looking for a **custom-developed solution** (which might be tight) or a **configuration/implementation of an existing CRM** (like Salesforce, HubSpot, or Pipedrive), which is more realistic for that timeframe.\n*   **Missing Information:** To give an accurate quote or plan, you should ask about:\n    *   Number of users.\n    *   Budget range.\n    *   Integrations (e.g., does it need to sync with their email, calendar, or accounting software?).\n    *   Data migration (are they moving info from spreadsheets or another system?)."
+      },
+      {
+        "id": 19,
+        "error": "gemini response is not valid JSON: To help you scope this project and respond to your client, here is a breakdown of the key details extracted from their message, along with the technical considerations you’ll need to address.\n\n### **1. Core Requirements (The \"What\")**\n*   **Platform Type:** Real Estate Listing/Classifieds Website.\n*   **Key Functionality:** Multi-user capability (Agent Portal).\n*   **Action Types:** Sales and Rentals.\n*   **Core Feature Set:** \n    *   Agent registration/login.\n    *   Property submission/listing forms (for agents).\n    *   Search and filter functionality (Location, Price, Type, etc.).\n    *   Property display pages with galleries.\n\n### **2. Project Constraints (The \"How\")**\n*   **Budget:** 1,800 EUR (This is a modest budget, suggesting a template-based or low-code approach rather than a custom-coded build from scratch).\n\n---\n\n### **3. Strategic Recommendations for your Proposal**\n\nGiven the budget of **1,800 EUR**, you should steer the client toward a solution that maximizes their funds without over-promising on custom development.\n\n#### **Recommended Technology Stack:**\n*   **WordPress + Real Estate Theme (e.g., Houzez or RealHomes):** \n    *   *Pros:* These themes come with built-in agent dashboards, map integrations, and search filters. They fit well within the budget and offer professional results.\n    *   *Cons:* Less flexibility if the client wants highly unique, \"never-before-seen\" features.\n*   **No-Code Platforms (Bubble.io):** \n    *   *Pros:* Highly customizable for specific agent workflows.\n    *   *Cons:* Can have a steeper learning curve for the client to manage later, and ongoing monthly subscription costs.\n\n#### **What you should clarify with the client (Next Steps):**\nTo ensure you aren't under-quoting, ask these questions before signing:\n1.  **Hosting/Domain:** Does this 1,800 EUR include initial setup costs (hosting, domain, premium theme license), or is that separate?\n2.  **Payment Processing:** Do they need to charge agents to post listings (subscription model)? If yes, you need to integrate Stripe/PayPal.\n3.  **Design:** Are they happy with a high-quality professional theme (customized with their brand), or are they expecting a 100% custom UI design from scratch? (Note: A 100% custom UI will likely exceed the 1,800 EUR budget).\n4.  **Maintenance:** Who will handle updates, security, and backups once the site is live?\n\n---\n\n### **Draft Reply Template**\n\n> \"Hi [Client Name],\n>\n> Thanks for sharing your requirements for the real estate property listing site. Based on your goal to have an agent-focused platform for sales and rentals, I’m confident we can build a robust solution that fits your budget of 1,800 EUR.\n>\n> To deliver this efficiently, I recommend using a premium, industry-standard real estate framework. This will provide your agents with a professional dashboard and advanced search filters while keeping development costs optimized.\n>\n> To ensure we are on the same page, could you clarify:\n> 1. Do you plan to charge agents for posting, or is this a free platform for them?\n> 2. Do you already have a brand logo and color scheme, or would you like me to handle the basic visual branding?\n> 3. Are there any specific features (like an interactive map or automated lead emails) that are 'must-haves' for launch?\n>\n> Once I have these details, I can put together a formal scope of work and a project timeline.\"\n\n**Does this look like it covers the project well, or would you like me to adjust the tone?**"
+      },
+      {
+        "id": 20,
+        "error": "gemini response is not valid JSON: Here are the details extracted from your client's message, organized for your project planning:\n\n### **Project Summary**\n*   **Project Type:** Mobile game development.\n*   **Target Audience:** Children.\n*   **Core Requirements:**\n    *   Simple, kid-friendly gameplay mechanics.\n    *   Cartoon-style visual aesthetic.\n    *   Progressive level structure (simple levels).\n\n### **Constraints & Logistics**\n*   **Budget:** $10,000 USD.\n*   **Timeline:** 6 months.\n\n---\n\n### **Strategic Considerations (For your next step):**\nSince this is a defined scope with a specific budget and timeline, you may want to clarify the following before signing:\n\n1.  **Platform:** Are they looking for iOS, Android, or both (Cross-platform/Unity/Flutter)?\n2.  **Monetization/Features:** Does the client expect ad integration, in-app purchases, or is it a premium ad-free experience? (Crucial for kid-oriented games to meet privacy regulations like COPPA).\n3.  **Assets:** Does the client already have character designs/art, or are they expecting you to hire an illustrator/animator within that $10k budget?\n4.  **Scope Definitions:** What constitutes a \"level\"? (e.g., 5 levels vs. 50 levels significantly impacts the 6-month dev cycle).\n\n**Would you like me to draft a professional response to the client to acknowledge these details or ask these clarifying questions?**"
+      },
+      {
+        "id": 21,
+        "error": "gemini response is not valid JSON: Here are the details from your client’s message, organized for your project planning:\n\n*   **Project Type:** Pharmacy Billing Software.\n*   **Key Feature Required:** Automated medicine stock alerts (low-stock notifications).\n*   **Budget:** 120,000 PKR.\n*   **Timeline:** 3 weeks.\n\n***\n\n**Suggested Next Steps for your follow-up:**\n1.  **Scope Clarification:** Do they need a desktop-based application or a web-based system?\n2.  **Hardware:** Do they need barcode scanner integration or receipt printer support?\n3.  **Data:** Will they need assistance migrating existing stock data (e.g., from Excel or manual ledgers)?\n4.  **Reporting:** Ask if they require specific reports (e.g., expiry date tracking, daily profit/loss, or supplier management) beyond the basic billing."
+      },
+      {
+        "id": 22,
+        "error": "gemini response is not valid JSON: To help you organize this project, here is a breakdown of the client's requirements and the key constraints you need to consider.\n\n### **Project Overview**\n*   **Goal:** Build a travel booking website (Flights + Hotels).\n*   **Budget:** £2,500 GBP.\n*   **Timeline:** 2 months (8 weeks).\n\n---\n\n### **Project Analysis & Feasibility Check**\n\n#### **1. Technical Complexity (The \"Red Flag\")**\nBuilding a functional travel booking site that pulls real-time flight and hotel data is **highly complex**.\n*   **APIs Required:** You will need to integrate GDS (Global Distribution Systems) like Amadeus, Sabre, or Travelport (for flights) and Expedia or Booking.com affiliate APIs (for hotels).\n*   **Cost Factor:** These APIs often have high setup costs, ongoing subscription fees, and complex developer documentation.\n*   **Compliance:** You will likely need to handle sensitive payment data (PCI-DSS compliance) and potentially hold an IATA license if you intend to act as the merchant of record for flights.\n\n#### **2. Budget Constraints (£2,500)**\nThis is a **very tight budget** for a custom build.\n*   **Custom Development:** A fully bespoke build would likely exceed this budget in development hours alone.\n*   **Recommended Approach:** You should look into **White-Label Travel Solutions**. Many providers offer pre-built booking engines that you can \"skin\" with the client’s branding. This is the only way to meet the 2-month deadline and stay within the £2,500 budget.\n\n#### **3. Timeline (2 Months)**\n*   **Weeks 1-2:** Scoping, API selection (White-label provider), and UI/UX wireframing.\n*   **Weeks 3-6:** Integration of the booking engine, payment gateway configuration, and branding.\n*   **Weeks 7-8:** Quality Assurance (QA) testing, bug fixing, and launch.\n*   *Note: This timeline is realistic only if you use an existing white-label travel platform.*\n\n---\n\n### **Questions to Ask the Client (Action Items)**\nTo manage expectations and avoid \"scope creep,\" send these questions to the client immediately:\n\n1.  **Do you have an existing relationship with a travel API provider?** (If not, they need to know that integration is the biggest cost).\n2.  **What is the \"Merchant of Record\" plan?** (Will they be processing the payments directly, or are they acting as an affiliate/referral site that sends users to other booking engines?)\n3.  **What is the priority for the launch?** (Should we focus on an MVP—Minimum Viable Product—with basic features, or a fully custom experience?)\n4.  **Do they have branding assets ready?** (Logos, color schemes, font choices).\n5.  **What is the maintenance budget?** (A travel site requires ongoing API monitoring and security patches; they need to know this isn't a \"build it and forget it\" project).\n\n### **My Recommendation for You**\nDo not commit to building this from scratch using raw code (e.g., React/Node.js from zero). **Pitch a White-Label solution.** Explain that this allows them to launch a professional, secure, and functional site within their budget and timeframe, while saving them thousands of pounds in custom API development."
+      },
+      {
+        "id": 23,
+        "error": "gemini response is not valid JSON: To provide a professional and organized response, I have broken down the client's request into the key project components you need to address.\n\nHere are the details from their message:\n\n### **1. Project Scope & Goal**\n*   **Core Task:** Develop and deploy an AI-powered chatbot.\n*   **Platform:** Website integration.\n*   **Key Functionality:** Automated customer service (answering questions).\n*   **Availability:** 24/7 (Day and night).\n\n### **2. Information Requested from You**\n*   **Pricing:** The client is looking for a breakdown of your service fees (this could be a flat project fee, a setup fee + maintenance fee, or an hourly rate).\n*   **Timeline:** The client needs to know how long it will take to go from concept to live deployment.\n\n---\n\n### **Strategic Advice for Your Reply**\nSince the client was brief, they likely have a \"problem\" (high support volume) and want a \"solution\" (automation). To give them an accurate quote and timeline, you should ask a few follow-up questions before committing to a price. \n\n**I suggest replying with something like this:**\n\n> \"Hi [Client Name],\n>\n> Thanks for reaching out! I’d love to help you implement a 24/7 AI support solution for your website.\n>\n> To give you an accurate quote and a realistic timeline, I’d like to learn a little more about the project:\n> 1. **Data Source:** Where will the AI get its information? (e.g., Do you have an FAQ page, a PDF manual, or website documentation I can scrape?)\n> 2. **Integrations:** Does the bot need to integrate with any other systems, such as a CRM (like Salesforce/HubSpot) or a ticketing system (like Zendesk)?\n> 3. **Volume:** Do you have an estimate of how many customer inquiries you receive per month?\n>\n> Once I have these details, I can provide a clear breakdown of costs and a project roadmap. Are you free for a quick 10-minute discovery call later this week to discuss?\"\n\n---\n\n**Would you like me to help you draft a specific proposal or a pricing structure based on the type of bot you intend to build?**"
+      },
+      {
+        "id": 24,
+        "error": "gemini response is not valid JSON: Based on the client's message, here are the key details summarized for your project planning:\n\n### **Project Overview: Learning Management System (LMS)**\n\n*   **Client Requirement:** Development of an online platform for classes and quizzes.\n*   **Budget:** 600,000 PKR.\n*   **Timeline:** 4 months.\n\n---\n\n### **Breakdown & Strategic Considerations**\n\nTo help you manage this project effectively, here are a few things to consider regarding these constraints:\n\n**1. Budget Analysis (600,000 PKR):**\n*   **Scope Management:** This is a moderate budget. To stay within it, you should prioritize \"Core Features\" (e.g., student registration, video hosting/integration, basic quiz engine, progress tracking) rather than custom-built complex features like proprietary video conferencing.\n*   **Platform Choice:** Consider using open-source frameworks (like Moodle, Canvas, or a custom build on MERN/Laravel/Django) versus building from scratch to save on development hours.\n\n**2. Timeline (4 Months):**\n*   **Month 1: Discovery & Design:** Requirements gathering, UI/UX wireframing, and database architecture.\n*   **Month 2: Development (Phase 1):** Building user management, class scheduling, and instructor/student dashboards.\n*   **Month 3: Development (Phase 2):** Integrating the quiz engine, assessment tools, and reporting features.\n*   **Month 4: Testing & Deployment:** Quality assurance (QA), bug fixing, user acceptance testing (UAT), and final deployment.\n\n**3. Potential Next Steps:**\n*   **Clarify Features:** Do they need a live classroom feature (Zoom/Google Meet integration) or strictly pre-recorded video lessons?\n*   **Platform Hosting:** Does the 600k include server costs/hosting, or is that a separate recurring expense for the client?\n*   **Maintenance:** Clarify if the 4-month timeline includes post-launch support or if that requires a separate service agreement.\n\n**Would you like me to help you draft a response to the client to clarify these points or confirm your availability?**"
+      }
+    ],
+    "details": []
+  },
+  "schema": {
+    "prompt_type": "schema",
+    "total": 12,
+    "valid_outputs": 12,
+    "valid_rate_percent": 100.0,
+    "field_correct": {
+      "service": 3,
+      "project_type": 3,
+      "budget": 12,
+      "currency": 12,
+      "deadline": 12
+    },
+    "total_fields_checked": 60,
+    "total_fields_correct": 42,
+    "field_accuracy_percent": 70.0,
+    "avg_latency_seconds": 18.1,
+    "failures": [],
+    "details": [
+      {
+        "id": 13,
+        "status": "success",
+        "latency_seconds": 61.44,
+        "actual": {
+          "service": "e-commerce website",
+          "project_type": "clothing shop",
+          "budget": 150000.0,
+          "currency": "PKR",
+          "deadline": "6 weeks",
+          "summary": "The client wants an e-commerce website developed for their clothing shop within 6 weeks with a budget of 150000 PKR.",
+          "missing_fields": [],
+          "needs_review": false
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 14,
+        "status": "success",
+        "latency_seconds": 47.96,
+        "actual": {
+          "service": "mobile app",
+          "project_type": "food delivery",
+          "budget": null,
+          "currency": null,
+          "deadline": null,
+          "summary": "Client is requesting the creation of a mobile app for food delivery and requires cost guidance as the budget is not yet decided.",
+          "missing_fields": [
+            "budget",
+            "currency",
+            "deadline"
+          ],
+          "needs_review": true
+        },
+        "fields": {
+          "service": "correct",
+          "project_type": "correct",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 15,
+        "status": "success",
+        "latency_seconds": 43.39,
+        "actual": {
+          "service": null,
+          "project_type": "website",
+          "budget": 350000.0,
+          "currency": "PKR",
+          "deadline": "2 months",
+          "summary": "A small hospital requires a website allowing patients to book doctor appointments online, with a budget of 350000 PKR and a 2-month deadline.",
+          "missing_fields": [
+            "service"
+          ],
+          "needs_review": true
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "correct",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 16,
+        "status": "success",
+        "latency_seconds": 50.55,
+        "actual": {
+          "service": "taxi booking service",
+          "project_type": "mobile app",
+          "budget": 5000.0,
+          "currency": "USD",
+          "deadline": "90 days",
+          "summary": "The client wants to start a taxi booking service and requires a mobile app like Uber for their city with a budget of 5000 USD within a 90-day deadline.",
+          "missing_fields": [],
+          "needs_review": false
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 17,
+        "status": "success",
+        "latency_seconds": 4.57,
+        "actual": {
+          "service": null,
+          "project_type": null,
+          "budget": null,
+          "currency": null,
+          "deadline": null,
+          "summary": "The client is seeking advice on how to start digitizing their growing business.",
+          "missing_fields": [
+            "service",
+            "project_type",
+            "budget",
+            "currency",
+            "deadline"
+          ],
+          "needs_review": true
+        },
+        "fields": {
+          "service": "correct",
+          "project_type": "correct",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 18,
+        "status": "success",
+        "latency_seconds": 1.17,
+        "actual": {
+          "service": "CRM software",
+          "project_type": null,
+          "budget": null,
+          "currency": null,
+          "deadline": "1 month",
+          "summary": "The client requires a CRM software solution for their sales team to manage leads and follow-ups, with a completion deadline of one month.",
+          "missing_fields": [
+            "project_type",
+            "budget",
+            "currency"
+          ],
+          "needs_review": true
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 19,
+        "status": "success",
+        "latency_seconds": 1.39,
+        "actual": {
+          "service": "property listing website",
+          "project_type": null,
+          "budget": 1800.0,
+          "currency": "EUR",
+          "deadline": null,
+          "summary": "The client requires a property listing website with functionality for agents to post houses for sale and rent, with a budget of 1800 EUR.",
+          "missing_fields": [
+            "project_type",
+            "deadline"
+          ],
+          "needs_review": true
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 20,
+        "status": "success",
+        "latency_seconds": 1.26,
+        "actual": {
+          "service": "mobile game development",
+          "project_type": "kids game",
+          "budget": 10000.0,
+          "currency": "USD",
+          "deadline": "6 months",
+          "summary": "Client wants to develop a small mobile game for kids featuring simple levels and cartoons with a budget of 10000 USD and a 6-month timeline.",
+          "missing_fields": [],
+          "needs_review": false
+        },
+        "fields": {
+          "service": "correct",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 21,
+        "status": "success",
+        "latency_seconds": 1.17,
+        "actual": {
+          "service": "billing software",
+          "project_type": "pharmacy management",
+          "budget": 120000.0,
+          "currency": "PKR",
+          "deadline": "3 weeks",
+          "summary": "The client requires a pharmacy billing software that includes medicine stock alerts, with a budget of 120000 PKR and a delivery timeline of 3 weeks.",
+          "missing_fields": [],
+          "needs_review": false
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 22,
+        "status": "success",
+        "latency_seconds": 1.38,
+        "actual": {
+          "service": "travel booking website",
+          "project_type": "web development",
+          "budget": 2500.0,
+          "currency": "GBP",
+          "deadline": "2 months",
+          "summary": "The client requires a travel booking website for flights and hotels with a budget of 2500 GBP and a 2-month completion timeframe.",
+          "missing_fields": [],
+          "needs_review": false
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 23,
+        "status": "success",
+        "latency_seconds": 1.45,
+        "actual": {
+          "service": "AI chatbot",
+          "project_type": null,
+          "budget": null,
+          "currency": null,
+          "deadline": null,
+          "summary": "Client is requesting an AI chatbot for their website to provide 24/7 customer support and is asking for pricing and timeline information.",
+          "missing_fields": [
+            "project_type",
+            "budget",
+            "currency",
+            "deadline"
+          ],
+          "needs_review": true
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      },
+      {
+        "id": 24,
+        "status": "success",
+        "latency_seconds": 1.95,
+        "actual": {
+          "service": "learning management system",
+          "project_type": "online classes and quizzes",
+          "budget": 600000.0,
+          "currency": "PKR",
+          "deadline": "4 months",
+          "summary": "The client is seeking the development of a learning management system to facilitate online classes and quizzes, with a budget of 600,000 PKR and a 4-month delivery timeline.",
+          "missing_fields": [],
+          "needs_review": false
+        },
+        "fields": {
+          "service": "wrong",
+          "project_type": "wrong",
+          "budget": "correct",
+          "currency": "correct",
+          "deadline": "correct"
+        }
+      }
+    ]
+  }
+}
